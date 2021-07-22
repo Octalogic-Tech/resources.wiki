@@ -2,9 +2,9 @@
 Collection of resource links
 
 ## Project Management
-- [Task Trackers](./wiki/Project-Management/Task-Trackers)
-- [Chat Services](Project-Management/Chat-Services)
-- [Time Trackers](./Project-Management/Time-Trackers)
+- [Task Trackers](Task-Trackers)
+- [Chat Services](Chat-Services)
+- [Time Trackers](Time-Trackers)
 
 ## Web Tools
-- [WYSIWYG Editors](./Web-Tools/WYSIWYG-Editors)
+- [WYSIWYG Editors](WYSIWYG-Editors)
