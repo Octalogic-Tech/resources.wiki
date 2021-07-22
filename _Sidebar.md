@@ -1,5 +1,7 @@
 * [Home](Home)
 * Project Management
-* [Task Tracker](Task-Tracker]
+    * [Task Trackers](Task-Trackers]
+    * [Chat Services](Chat-Services)
+    * [Time Trackers](Time-Trackers)
 * Web Tools
     * [WYSIWYG Editors](WYSIWYG-Editors)
