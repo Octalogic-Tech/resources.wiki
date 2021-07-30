@@ -5,3 +5,4 @@
     * [Time Trackers](Time-Trackers)
 * Web Tools
     * [WYSIWYG Editors](WYSIWYG-Editors)
+    * [Typescript Tooling](Typescript-Tooling)
