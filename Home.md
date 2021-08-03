@@ -9,3 +9,4 @@ Collection of resource links
 ## Web Tools
 - [WYSIWYG Editors](WYSIWYG-Editors)
 - [Typescript Tooling](Typescript-Tooling)
+- [Email Tooling](Email-Tooling)
