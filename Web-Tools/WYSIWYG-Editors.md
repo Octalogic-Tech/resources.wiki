@@ -20,3 +20,19 @@
 - Authors: Jude, Saichand, Shreyog
 
 ---
+
+### Medium Editor
+
+- Description : Medium Editor
+- Usage : FOSS
+- Link : [https://github.com/yabwe/medium-editor](https://github.com/yabwe/medium-editor)
+
+---
+
+### Editor.js
+
+- Description : Editor.js
+- Usage : FOSS
+- Link : [https://github.com/codex-team/editor.js](https://github.com/codex-team/editor.js)
+
+---
