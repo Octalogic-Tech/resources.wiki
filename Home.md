@@ -10,3 +10,6 @@ Collection of resource links
 - [WYSIWYG Editors](WYSIWYG-Editors)
 - [Typescript Tooling](Typescript-Tooling)
 - [Email Tooling](Email-Tooling)
+
+## Email Tools
+- [Email Tester](Email)
