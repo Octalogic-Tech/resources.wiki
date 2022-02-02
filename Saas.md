@@ -15,9 +15,14 @@
 - Description : Plasmic
 - Link : [https://www.plasmic.app/](https://www.plasmic.app/)
 
-### Appsmith
+### Plasmic
 
-- Description : Appsmith
-- Link : [https://www.appsmith.com/](https://www.appsmith.com/)
+- Description : Plasmic
+- Link : [https://www.plasmic.app/](https://www.plasmic.app/)
+
+### NHost
+
+- Description : NHost
+- Link : [https://nhost.io/](https://nhost.io/)
 ---
 
