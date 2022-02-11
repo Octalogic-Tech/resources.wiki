@@ -24,5 +24,10 @@
 
 - Description : NHost
 - Link : [https://nhost.io/](https://nhost.io/)
+
+### Partytown
+
+- Description : Partytown
+- Link : [https://github.com/BuilderIO/partytown](https://github.com/BuilderIO/partytown)
 ---
 
