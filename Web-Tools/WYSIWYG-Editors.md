@@ -36,3 +36,11 @@
 - Link : [https://github.com/codex-team/editor.js](https://github.com/codex-team/editor.js)
 
 ---
+
+### Paperbits
+
+- Description : Paperbits
+- Usage : FOSS
+- Link : [https://github.com/paperbits](https://demo.paperbits.io/)
+
+---
