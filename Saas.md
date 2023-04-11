@@ -15,11 +15,6 @@
 - Description : Plasmic
 - Link : [https://www.plasmic.app/](https://www.plasmic.app/)
 
-### Plasmic
-
-- Description : Plasmic
-- Link : [https://www.plasmic.app/](https://www.plasmic.app/)
-
 ### NHost
 
 - Description : NHost
@@ -49,8 +44,32 @@
 - Link : [https://neon.tech/](https://neon.tech/)
 ---
 
-### Neon
+### Motion Canvas
 
 - Description : Motion Canvas
 - Link : [https://motioncanvas.io/](https://motioncanvas.io/)
+---
+
+### Motion Canvas
+
+- Description : Upstash
+- Link : [https://upstash.com/](https://upstash.com/)
+---
+
+### Planet Scale
+
+- Description : Planet Scale
+- Link : [https://planetscale.com/](https://planetscale.com/)
+---
+
+### Clerk
+
+- Description : Clerk
+- Link : [https://clerk.com/](https://clerk.com/)
+---
+
+### Axiom
+
+- Description : Axiom
+- Link : [https://axiom.co/](https://axiom.co/)
 ---
