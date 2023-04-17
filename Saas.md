@@ -74,9 +74,14 @@
 - Link : [https://axiom.co/](https://axiom.co/)
 ---
 
-
 ### Axiom
 
 - Description : DrawSQL
 - Link : [https://drawsql.app/](https://drawsql.app/)
+---
+
+### Prismic
+
+- Description : Prismic
+- Link : [https://prismic.io/](https://prismic.io/)
 ---
