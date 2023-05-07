@@ -85,3 +85,9 @@
 - Description : Prismic
 - Link : [https://prismic.io/](https://prismic.io/)
 ---
+
+### Infiscal
+
+- Description : Prismic
+- Link : [https://infisical.com/](https://infisical.com/)
+---
