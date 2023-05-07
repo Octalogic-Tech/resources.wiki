@@ -88,6 +88,6 @@
 
 ### Infiscal
 
-- Description : Prismic
+- Description : Infiscal
 - Link : [https://infisical.com/](https://infisical.com/)
 ---
