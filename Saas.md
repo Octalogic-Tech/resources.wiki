@@ -91,3 +91,9 @@
 - Description : Infiscal
 - Link : [https://infisical.com/](https://infisical.com/)
 ---
+
+### Database Package Manager
+
+- Description : Database Package Manager
+- Link : [https://database.dev/](https://database.dev/)
+---
