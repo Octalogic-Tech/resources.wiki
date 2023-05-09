@@ -103,3 +103,15 @@
 - Description : Unlighthouse
 - Link : [https://unlighthouse.dev/](https://unlighthouse.dev/)
 ---
+
+### Tauri
+
+- Description : Tauri
+- Link : [https://tauri.app/](https://tauri.app/)
+---
+
+### Wails
+
+- Description : Wails
+- Link : [https://wails.io/](https://wails.io/)
+---
