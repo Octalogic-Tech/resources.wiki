@@ -115,3 +115,9 @@
 - Description : Wails
 - Link : [https://wails.io/](https://wails.io/)
 ---
+
+### Modal
+
+- Description : Cloud GPU Serverless Compute
+- Link : [https://modal.com/](https://modal.com/)
+---
