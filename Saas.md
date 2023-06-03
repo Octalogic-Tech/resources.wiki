@@ -121,3 +121,9 @@
 - Description : Cloud GPU Serverless Compute
 - Link : [https://modal.com/](https://modal.com/)
 ---
+
+### Plane
+
+- Description : Open source Jira Alternative
+- Link : [https://plane.so/](https://plane.so/)
+---
