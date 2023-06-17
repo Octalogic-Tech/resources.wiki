@@ -127,3 +127,9 @@
 - Description : Open source Jira Alternative
 - Link : [https://plane.so/](https://plane.so/)
 ---
+
+### React Email
+
+- Description : React based email templating
+- Link : [https://react.email/](https://react.email/)
+---
