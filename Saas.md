@@ -74,7 +74,7 @@
 - Link : [https://axiom.co/](https://axiom.co/)
 ---
 
-### Axiom
+### DrawSQL
 
 - Description : DrawSQL
 - Link : [https://drawsql.app/](https://drawsql.app/)
