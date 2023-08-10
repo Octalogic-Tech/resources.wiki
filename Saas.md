@@ -133,3 +133,9 @@
 - Description : React based email templating
 - Link : [https://react.email/](https://react.email/)
 ---
+
+### MailBites
+
+- Description : Mailbites simplifies email templates development
+- Link : [https://www.mailbites.io/](https://www.mailbites.io/)
+---
