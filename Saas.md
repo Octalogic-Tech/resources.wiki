@@ -139,3 +139,22 @@
 - Description : Mailbites simplifies email templates development
 - Link : [https://www.mailbites.io/](https://www.mailbites.io/)
 ---
+
+### Hygraph
+
+- Description : Headless Vue CMS
+- Link : [https://hygraph.com/](https://hygraph.com/)
+---
+
+
+### Prismic
+
+- Description : Headless CMS
+- Link : [https://prismic.io/](https://prismic.io/)
+---
+
+### Storyblok
+
+- Description : Headless CMS
+- Link : [https://www.storyblok.com/](https://www.storyblok.com/)
+---
