@@ -158,3 +158,9 @@
 - Description : Headless CMS
 - Link : [https://www.storyblok.com/](https://www.storyblok.com/)
 ---
+
+### WorkOS
+
+- Description : WorkOS Auth
+- Link : [https://workos.com/](https://workos.com/)
+---
